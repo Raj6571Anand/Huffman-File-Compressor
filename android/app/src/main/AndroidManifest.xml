@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
         android:label="Huffman File Compressor"
+=======
+        android:label="huffman_file_compressor"
+>>>>>>> 8d570f28e51b3fda9c3057789797a7c3d8df52ac
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
